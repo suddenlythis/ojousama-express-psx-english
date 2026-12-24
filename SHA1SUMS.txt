@@ -1,0 +1,16 @@
+Ojousama Express (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+312a834e7003f40d043adb206540b50763ec66db  OjousamaExpress-EN-v1.0.zip
+
+Files inside the zip
+9861904240e97f48507222d591daa9c230a7db29  OjousamaExpress-EN-v1.0-Disc1.xdelta
+dd9c7bee8b0869ee9c172e69c4709be4dc3bd453  OjousamaExpress-EN-v1.0-Disc2.xdelta
+
+Your original files
+a672e6135f6e1b0d232da02594368d80ff42868c  Ojousama Express (Japan) (Disc 1).bin
+6751e363ad7aca154e2d5ea776c11dba7c1b2aaf  Ojousama Express (Japan) (Disc 2).bin
+
+After patching
+778495efa843167612e1300c70fba60c46950b7a  Ojousama Express (English) (Disc 1).bin
+c9869d803a9d58c989ac032c87ee3a58bdf4db78  Ojousama Express (English) (Disc 2).bin
