@@ -98,7 +98,6 @@ text. Nothing about the story, the events or the rules was changed.
 
 ## Not translated
 
-- The voices. The spoken lines stay in Japanese, with the English in the text window.
 - Small signs far off in the painted scenery, and the fine print on some posters.
 
 If you find a problem, please open an issue and say where in the game it happened.
